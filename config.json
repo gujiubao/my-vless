@@ -9,7 +9,7 @@
       "settings": {
         "clients": [
           {
-            "id": "${UUID}"
+            "id": "be0d1530-0dd3-4b4a-be0e-4c431a71d2b9"
           }
         ],
         "decryption": "none"
