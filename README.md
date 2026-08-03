@@ -60,7 +60,12 @@ vless://你的UUID@xxx.railway.app:443?encryption=none&security=tls&sni=xxx.rail
 2. Cloudflare DNS 添加 CNAME 记录，代理状态设为**仅 DNS（灰云）**
 3. 等待 Railway 自动签发 TLS 证书（约 5-10 分钟）
 4. 证书签发后可将 Cloudflare 改为**橙云（代理开启）**并使用优选 IP
-5. <img width="770" height="351" alt="image" src="https://github.com/user-attachments/assets/3e199264-e6f4-48d1-9b30-d99cb603f291" />
+5. 关于自定义域名设置，修改CNAME,TXT记录
+6. <img width="1600" height="523" alt="image" src="https://github.com/user-attachments/assets/0007c19b-66ee-4db9-8172-bef380a23bf0" />
+
+7. <img width="770" height="351" alt="image" src="https://github.com/user-attachments/assets/3e199264-e6f4-48d1-9b30-d99cb603f291" />
+
+
 
 
 ### Cloudflare 优选 IP 配置
