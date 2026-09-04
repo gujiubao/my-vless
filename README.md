@@ -23,7 +23,7 @@ my-vless/
 
 1. Fork 或克隆本仓库到你的 GitHub（建议设为 Private）
 2. 在 Railway 新建项目 → Deploy from GitHub repo → 选择本仓库
-3. 在 Railway → Variables 添加环境变量：
+3. 在 config.json中修改新的UUID：
    ```
    UUID = 你的uuid
    ```
