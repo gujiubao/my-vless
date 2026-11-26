@@ -90,3 +90,5 @@ Host:  vless.yourdomain.com
 - 基于官方镜像 `ghcr.io/xtls/xray-core`，代码完全透明可审计
 - 仅包含 VLESS inbound 和 freedom outbound，无任何附加功能
 - 不收集任何数据，不上传任何信息
+- 代码空间部署Argo tunnel
+vmpt="8080" argo="vmpt" agn="mayi.lancao.de5.net" agk="eyJhIjoiOTkyYjExNzc0ZTI5NDU5YzM3OGUxZTkwNmQyNTE1NzUiLCJ0IjoiN2E0ZWI2ZWUtNjk1Ni00ZTljLWIxNzItNTdjZDA5ZWRlMjFmIiwicyI6IllUTTFOek5oT1dNdE1qZzNOUzAwWkdRMExXSTVaakF0TURNME56Um1ZekZqWlRNNCJ9" bash <(curl -Ls https://raw.githubusercontent.com/yonggekkk/argosbx/main/argosbx.sh)
