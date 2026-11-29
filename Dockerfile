@@ -1,7 +1,15 @@
-FROM ghcr.io/xtls/xray-core:latest
+FROM node:alpine3.22
 
-COPY config.json /etc/xray/config.json
+WORKDIR /tmp
 
-EXPOSE 443
+COPY index.js index.html package.json ./
 
-CMD ["run", "-c", "/etc/xray/config.json"]
+EXPOSE 3000/tcp
+
+RUN apk update && apk upgrade &&\
+    apk add --no-cache openssl curl gcompat iproute2 coreutils &&\
+    apk add --no-cache bash &&\
+    chmod +x index.js &&\
+    npm install
+
+CMD ["node", "index.js"]
